@@ -1,0 +1,8 @@
+stage('Deploy to Kubernetes') {
+    steps {
+        sh '''
+        kubectl set image deployment/demo-deployment \
+        demo-container=$IMAGE
+        '''
+    }
+}
